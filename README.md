@@ -20,8 +20,9 @@ pipeline: one DXF in, a verified buildable envelope out.
 ## Layout
 
 - `src/qiangpai/` — the geometry engine (DXF ingest, setback rules, sunlight, envelope)
-- `web/` — the web front end and backend API
-- `tests/` — the engine test suite
+
+This public snapshot contains the geometry engine. The web front end and the
+full test suite are developed alongside it and are not included here.
 
 ## Recent work (Global Hack Week, Dec 2026)
 
@@ -37,7 +38,7 @@ per-edge measurements recomputed from the drawing geometry:
 
 ## Tech
 
-Python (geometry engine, ezdxf/shapely-style geometry), JavaScript/HTML/CSS web UI.
+Python (geometry engine, ezdxf/shapely-style geometry).
 
 ## Note
 
